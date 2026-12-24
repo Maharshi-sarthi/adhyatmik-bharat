@@ -1,13 +1,13 @@
 {
   "date": {
-    "gregorian": "24 December 2026",
-    "gregorian_short": "2026-12-24",
-    "weekday_en": "Thursday",
-    "weekday_hi": "गुरुवार",
-    "day_deity": "Brihaspati",
-    "day_deity_hi": "बृहस्पति",
-    "prev_date": "2026-12-23",
-    "next_date": "2026-12-25"
+    "gregorian": "25 December 2026",
+    "gregorian_short": "2026-12-25",
+    "weekday_en": "Friday",
+    "weekday_hi": "शुक्रवार",
+    "day_deity": "Shukra",
+    "day_deity_hi": "शुक्र",
+    "prev_date": "2026-12-24",
+    "next_date": "2026-12-26"
   },
   "hindu_calendar": {
     "vikram_samvat": 2083,
@@ -17,44 +17,44 @@
     "masa_hi": "पौष",
     "purnimanta": "Magha",
     "purnimanta_hi": "माघ",
-    "paksha": "Shukla",
-    "paksha_hi": "शुक्ल"
+    "paksha": "Krishna",
+    "paksha_hi": "कृष्ण"
   },
   "panch_ang": {
     "tithi": {
-      "number": 15,
-      "name": "Purnima",
-      "name_hi": "पूर्णिमा",
-      "paksha": "Shukla",
-      "paksha_hi": "शुक्ल"
+      "number": 17,
+      "name": "Dwitiya",
+      "name_hi": "द्वितीया",
+      "paksha": "Krishna",
+      "paksha_hi": "कृष्ण"
     },
     "nakshatra": {
-      "name": "Ardra",
-      "name_hi": "आर्द्रा",
+      "name": "Punarvasu",
+      "name_hi": "पुनर्वसु",
       "pada": 1,
-      "index": 6,
-      "lord": "Rahu",
-      "deity": "Rudra"
+      "index": 7,
+      "lord": "Brihaspati",
+      "deity": "Aditi"
     },
     "yoga": {
-      "name": "Shukla",
-      "name_hi": "शुक्ल",
+      "name": "Brahma",
+      "name_hi": "ब्रह्म",
       "nature": "good"
     },
     "karana1": {
-      "name": "Bava",
-      "name_hi": "बव",
+      "name": "Taitila",
+      "name_hi": "तैतिल",
       "nature": "good"
     },
     "karana2": {
-      "name": "Balava",
-      "name_hi": "बालव",
+      "name": "Garija",
+      "name_hi": "गर",
       "nature": "good"
     },
     "var": {
-      "name": "Thursday",
-      "name_hi": "गुरुवार",
-      "deity": "Brihaspati"
+      "name": "Friday",
+      "name_hi": "शुक्रवार",
+      "deity": "Shukra"
     }
   },
   "sun_moon": {
@@ -63,8 +63,8 @@
     "sunrise_24": "07:11",
     "sunset_24": "17:30",
     "solar_noon": "12:20 PM",
-    "moonrise": "05:48 PM",
-    "moonset": "07:26 AM",
+    "moonrise": "07:02 PM",
+    "moonset": "08:26 AM",
     "sun_rashi": "Dhanu",
     "sun_rashi_hi": "धनु",
     "moon_rashi": "Mithun",
@@ -72,112 +72,113 @@
   },
   "auspicious": {
     "abhijit_muhurat": "11:56 AM - 12:44 PM",
-    "amrit_kalam": "07:43 AM - 11:31 AM"
+    "amrit_kalam": "08:30 AM - 12:18 PM"
   },
   "inauspicious": {
-    "rahu_kalam": "02:41 PM - 04:11 PM",
-    "yama_kandam": "08:41 AM - 10:11 AM",
-    "gulika_kalam": "02:41 PM - 04:11 PM",
-    "varjyam": "07:36 AM - 09:12 AM",
+    "rahu_kalam": "11:41 AM - 01:11 PM",
+    "yama_kandam": "05:41 PM - 07:11 PM",
+    "gulika_kalam": "01:11 PM - 02:41 PM",
+    "varjyam": "08:39 AM - 10:15 AM",
     "dur_muhurtam": [
-      "05:35 PM - 06:23 PM"
+      "01:35 PM - 02:23 PM",
+      "02:23 PM - 03:11 PM"
     ]
   },
   "chaughadi": [
     {
       "slot": 1,
-      "name": "Shubh",
-      "name_hi": "शुभ",
+      "name": "Udveg",
+      "name_hi": "उद्वेग",
       "time": "07:11 AM - 08:28 AM",
-      "is_good": true
+      "is_good": false
     },
     {
       "slot": 2,
-      "name": "Rog",
-      "name_hi": "रोग",
+      "name": "Char",
+      "name_hi": "चर",
       "time": "08:28 AM - 09:45 AM",
-      "is_good": false
+      "is_good": true
     },
     {
       "slot": 3,
-      "name": "Udveg",
-      "name_hi": "उद्वेग",
+      "name": "Labh",
+      "name_hi": "लाभ",
       "time": "09:45 AM - 11:03 AM",
-      "is_good": false
+      "is_good": true
     },
     {
       "slot": 4,
-      "name": "Char",
-      "name_hi": "चर",
+      "name": "Amrit",
+      "name_hi": "अमृत",
       "time": "11:03 AM - 12:20 PM",
       "is_good": true
     },
     {
       "slot": 5,
-      "name": "Labh",
-      "name_hi": "लाभ",
+      "name": "Kaal",
+      "name_hi": "काल",
       "time": "12:20 PM - 01:37 PM",
-      "is_good": true
+      "is_good": false
     },
     {
       "slot": 6,
-      "name": "Amrit",
-      "name_hi": "अमृत",
+      "name": "Shubh",
+      "name_hi": "शुभ",
       "time": "01:37 PM - 02:55 PM",
       "is_good": true
     },
     {
       "slot": 7,
-      "name": "Kaal",
-      "name_hi": "काल",
+      "name": "Rog",
+      "name_hi": "रोग",
       "time": "02:55 PM - 04:12 PM",
       "is_good": false
     },
     {
       "slot": 8,
-      "name": "Shubh",
-      "name_hi": "शुभ",
+      "name": "Udveg",
+      "name_hi": "उद्वेग",
       "time": "04:12 PM - 05:30 PM",
-      "is_good": true
+      "is_good": false
     }
   ],
   "graha_positions": [
     {
       "planet": "Surya",
       "planet_hi": "सूर्य",
-      "longitude": 247.95,
-      "degree_in_rashi": "8.0",
+      "longitude": 248.97,
+      "degree_in_rashi": "9.0",
       "rashi": "Dhanu",
       "rashi_hi": "धनु"
     },
     {
       "planet": "Chandra",
       "planet_hi": "चन्द्र",
-      "longitude": 67.38,
-      "degree_in_rashi": "7.4",
+      "longitude": 82.68,
+      "degree_in_rashi": "22.7",
       "rashi": "Mithun",
       "rashi_hi": "मिथुन"
     },
     {
       "planet": "Mangal",
       "planet_hi": "मंगल",
-      "longitude": 134.39,
-      "degree_in_rashi": "14.4",
+      "longitude": 134.58,
+      "degree_in_rashi": "14.6",
       "rashi": "Simha",
       "rashi_hi": "सिंह"
     },
     {
       "planet": "Budh",
       "planet_hi": "बुध",
-      "longitude": 243.02,
-      "degree_in_rashi": "3.0",
+      "longitude": 244.59,
+      "degree_in_rashi": "4.6",
       "rashi": "Dhanu",
       "rashi_hi": "धनु"
     },
     {
       "planet": "Brihaspati",
       "planet_hi": "बृहस्पति",
-      "longitude": 122.59,
+      "longitude": 122.55,
       "degree_in_rashi": "2.6",
       "rashi": "Simha",
       "rashi_hi": "सिंह"
@@ -185,45 +186,40 @@
     {
       "planet": "Shukra",
       "planet_hi": "शुक्र",
-      "longitude": 201.54,
-      "degree_in_rashi": "21.5",
+      "longitude": 202.47,
+      "degree_in_rashi": "22.5",
       "rashi": "Tula",
       "rashi_hi": "तुला"
     },
     {
       "planet": "Shani",
       "planet_hi": "शनि",
-      "longitude": 343.85,
-      "degree_in_rashi": "13.8",
+      "longitude": 343.87,
+      "degree_in_rashi": "13.9",
       "rashi": "Meen",
       "rashi_hi": "मीन"
     },
     {
       "planet": "Rahu",
       "planet_hi": "राहु",
-      "longitude": 297.39,
-      "degree_in_rashi": "27.4",
+      "longitude": 297.28,
+      "degree_in_rashi": "27.3",
       "rashi": "Makar",
       "rashi_hi": "मकर"
     },
     {
       "planet": "Ketu",
       "planet_hi": "केतु",
-      "longitude": 117.39,
-      "degree_in_rashi": "27.4",
+      "longitude": 117.28,
+      "degree_in_rashi": "27.3",
       "rashi": "Kark",
       "rashi_hi": "कर्क"
     }
   ],
   "vrats": [
     {
-      "name": "Purnima Vrat",
-      "name_hi": "पूर्णिमा व्रत",
-      "type": "major"
-    },
-    {
-      "name": "Guruvar Vrat",
-      "name_hi": "गुरुवार व्रत",
+      "name": "Shukravar Vrat",
+      "name_hi": "शुक्रवार व्रत",
       "type": "minor"
     }
   ],
